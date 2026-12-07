@@ -2,12 +2,12 @@
     color-scheme: light;
     --ink: #292a25;
     --muted: #73756d;
-    --paper: #f7f2e9;
+    --paper: #faf6f1;
     --card: #fffdf9;
     --line: #e9e1d5;
-    --green: #355b48;
-    --green-dark: #284736;
-    --green-soft: #e9f0e9;
+    --coffee: #6f4e37;
+    --coffee-dark: #543a2a;
+    --coffee-soft: #efe7de;
     --orange: #d88950;
     --error: #a52f2a;
     --error-bg: #fff0ed;
@@ -23,7 +23,7 @@ body {
     min-height: 100vh;
     margin: 0;
     background:
-        radial-gradient(ellipse at 92% 5%, rgba(216, 137, 80, 0.1), transparent 28rem),
+        radial-gradient(ellipse at 92% 5%, rgba(111, 78, 55, 0.1), transparent 28rem),
         var(--paper);
     color: var(--ink);
     font-family: "Segoe UI", Arial, sans-serif;
@@ -68,7 +68,7 @@ button {
     height: 38px;
     place-items: center;
     border-radius: 50%;
-    background: var(--green);
+    background: var(--coffee);
     color: #fffdf9;
     font-family: Georgia, serif;
     font-size: 1.25rem;
@@ -92,7 +92,7 @@ button {
 
 .eyebrow {
     margin: 0 0 7px;
-    color: var(--green);
+    color: var(--coffee);
     font-size: 0.75rem;
     font-weight: 800;
     letter-spacing: 0.12em;
@@ -166,8 +166,8 @@ h1 {
     height: 44px;
     place-items: center;
     border-radius: 50%;
-    background: var(--green-soft);
-    color: var(--green);
+    background: var(--coffee-soft);
+    color: var(--coffee);
     font-size: 1.25rem;
 }
 
@@ -186,7 +186,7 @@ h1 {
 
 .menu-category h3 {
     margin: 0 0 10px;
-    color: var(--green);
+    color: var(--coffee);
     font-size: 1.12rem;
     font-weight: 600;
 }
@@ -257,8 +257,8 @@ h1 {
 }
 
 input:focus {
-    border-color: var(--green);
-    outline: 3px solid rgba(53, 91, 72, 0.15);
+    border-color: var(--coffee);
+    outline: 3px solid rgba(111, 78, 55, 0.16);
 }
 
 .order-controls {
@@ -285,7 +285,7 @@ input:focus {
 }
 
 .total-row output {
-    color: var(--green);
+    color: var(--coffee);
     font-size: 1.35rem;
     font-weight: 800;
     font-variant-numeric: tabular-nums;
@@ -295,13 +295,14 @@ input:focus {
     min-height: 46px;
     padding: 11px 18px;
     border: 0;
-    border-radius: 10px;
+    border-radius: 14px;
     font-weight: 750;
     transition: background-color 140ms ease, transform 140ms ease;
 }
 
 .button:hover:not(:disabled) {
     transform: translateY(-1px);
+    filter: brightness(0.9);
 }
 
 .button:focus-visible,
@@ -316,21 +317,21 @@ input:focus {
 }
 
 .button-primary {
-    background: var(--green);
+    background: var(--coffee);
     color: #fff;
 }
 
 .button-primary:hover:not(:disabled) {
-    background: var(--green-dark);
+    background: var(--coffee-dark);
 }
 
 .button-secondary {
-    background: #f0e6d8;
-    color: #493a2d;
+    background: #90745f;
+    color: #fff;
 }
 
 .button-secondary:hover:not(:disabled) {
-    background: #e7d8c5;
+    background: var(--coffee);
 }
 
 .section-description {
@@ -407,7 +408,7 @@ input:focus {
 }
 
 .status-card strong {
-    color: var(--green);
+    color: var(--coffee);
 }
 
 .status-lines {
@@ -445,7 +446,7 @@ input:focus {
 
 .site-footer span {
     padding: 0 6px;
-    color: var(--orange);
+    color: var(--coffee);
 }
 
 @media (max-width: 760px) {
@@ -455,6 +456,19 @@ input:focus {
 
     .intro {
         padding-top: 38px;
+    }
+}
+
+@media (max-width: 600px) {
+    .menu-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .quantity-field {
+        flex: 0 0 auto;
+        width: 82px;
+        text-align: left;
     }
 }
 
